@@ -172,7 +172,6 @@ private fun LazyListScope.content(
 }
 
 @Composable
-@Composable
 private fun ContributorsErrorState(
     message: String,
     modifier: Modifier = Modifier,
