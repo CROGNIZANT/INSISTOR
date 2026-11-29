@@ -1,0 +1,67 @@
+insistor-res: ":insistor-resources" {
+  "Shared resources"
+  "strings and drawables"
+}
+insistor-base: ":insistor-base" {
+  "Code shared everywhere"
+}
+insistor-data: ":insistor-data" {
+  "Data Layer" {
+    style {
+      fill: blue
+      font-color: white
+    }
+  }
+  "CRUD: Repositories & DataSources"
+}
+insistor-domain: ":insistor-domain" {
+  "Domain Layer" {
+    style {
+      fill: blue
+      font-color: white
+    }
+  }
+  "Business logic & rules"
+}
+insistor-common-ui: ":insistor-common-ui" {
+  "UI components bundled with domain logic"
+}
+insistor-nav: ":insistor-navigation" {
+  "Screen destinations"
+  "Navigation logic"
+}
+insistor-design: ":insistor-design" {
+  "Insistor's design system"
+}
+screens: ":screen/feature" {
+  "UI Layer" {
+    style {
+      fill: blue
+      font-color: white
+    }
+  }
+  ":screen-home"
+  ":feature-google-drive"
+  ":screen-abc"
+  ":feature-xyz"
+}
+app: ":app" {
+  "App monolith shipped to the PlayStore"
+  "Wires the implementation of all screens"
+}
+
+insistor-data -> insistor-base
+insistor-domain -> insistor-data
+insistor-domain -> insistor-base
+
+insistor-design -> insistor-res
+insistor-nav -> insistor-domain
+insistor-nav -> insistor-design
+
+insistor-common-ui -> insistor-nav
+
+screens -> insistor-common-ui
+screens -> insistor-nav
+screens -> insistor-res
+
+app -> screens
