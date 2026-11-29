@@ -1,7 +1,6 @@
 # INSISTOR
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![APK](https://github.com/CROGNIZANT/INSISTOR/actions/workflows/apk.yml/badge.svg)](https://github.com/CROGNIZANT/INSISTOR/actions/workflows/apk.yml)
 
 **INSISTOR** is a free, open-source personal finance and money manager app for Android.
 It is written entirely in Kotlin with Jetpack Compose and is designed to make tracking
